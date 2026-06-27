@@ -53,6 +53,13 @@ My canonical production starter: Next.js 16 + Bun + Supabase + Doppler, with lin
 
 ---
 
+## 📊 GitHub Activity
+
+![Miguel's GitHub stats](https://github-readme-stats.vercel.app/api?username=medinamiguelpt&show_icons=true&count_private=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=medinamiguelpt&layout=compact&count_private=true&hide_border=true)
+
+---
+
 ## 📈 What I focus on
 Security-conscious, ship-it-end-to-end engineering: typed strict code, externalized secrets, Postgres Row-Level Security, automated billing, and clean CI/CD. I build the whole product, not just one layer.
 
